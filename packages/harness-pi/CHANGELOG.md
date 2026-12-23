@@ -1,5 +1,15 @@
 # @ai-sdk/harness-pi
 
+## 2.0.13
+
+### Patch Changes
+
+- c8bde59: feat(harness): clean up `HarnessV2` spec to always use `harnessOptions` instead of `providerOptions` except for the case where it's actually referring to provider options
+- Updated dependencies [c8bde59]
+- Updated dependencies [8a7fb48]
+- Updated dependencies [41acb58]
+  - @ai-sdk/harness@2.0.13
+
 ## 2.0.12
 
 ### Patch Changes

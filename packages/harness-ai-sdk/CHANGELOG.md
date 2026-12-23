@@ -1,5 +1,21 @@
 # @ai-sdk/harness-ai-sdk
 
+## 1.0.13
+
+### Patch Changes
+
+- c8bde59: feat(harness): clean up `HarnessV2` spec to always use `harnessOptions` instead of `providerOptions` except for the case where it's actually referring to provider options
+- 41acb58: chore(harness-ai-sdk): properly process `harnessMetadata`
+- Updated dependencies [c8bde59]
+- Updated dependencies [8a7fb48]
+- Updated dependencies [05831f1]
+- Updated dependencies [58718c8]
+- Updated dependencies [41acb58]
+  - @ai-sdk/harness@2.0.13
+  - @ai-sdk/mcp@2.0.122
+  - ai@7.1.19
+  - @ai-sdk/tool-bash@2.0.19
+
 ## 1.0.12
 
 ### Patch Changes

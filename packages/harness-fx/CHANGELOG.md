@@ -1,5 +1,18 @@
 # @ai-sdk/harness-fx
 
+## 2.0.13
+
+### Patch Changes
+
+- c8bde59: feat(harness): clean up `HarnessV2` spec to always use `harnessOptions` instead of `providerOptions` except for the case where it's actually referring to provider options
+- 41acb58: chore(harness-fx): properly process `harnessMetadata`
+- Updated dependencies [c8bde59]
+- Updated dependencies [8a7fb48]
+- Updated dependencies [05831f1]
+- Updated dependencies [41acb58]
+  - @ai-sdk/harness@2.0.13
+  - @ai-sdk/mcp@2.0.122
+
 ## 2.0.12
 
 ### Patch Changes

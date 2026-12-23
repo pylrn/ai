@@ -1,5 +1,11 @@
 # ai
 
+## 7.1.19
+
+### Patch Changes
+
+- 58718c8: chore: fix declaration types for TypeScript 7.1 compatibility
+
 ## 7.1.18
 
 ### Patch Changes

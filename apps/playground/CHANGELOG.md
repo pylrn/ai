@@ -1,5 +1,13 @@
 # ai-sdk-playground
 
+## 0.0.15
+
+### Patch Changes
+
+- Updated dependencies [58718c8]
+  - ai@7.1.19
+  - @ai-sdk/react@4.0.215
+
 ## 0.0.14
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @ai-sdk/sandbox-just-bash
 
+## 1.0.225
+
+### Patch Changes
+
+- Updated dependencies [c8bde59]
+- Updated dependencies [8a7fb48]
+- Updated dependencies [41acb58]
+  - @ai-sdk/harness@2.0.13
+
 ## 1.0.224
 
 ### Patch Changes

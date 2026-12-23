@@ -1,5 +1,15 @@
 # @ai-sdk/harness
 
+## 2.0.13
+
+### Patch Changes
+
+- c8bde59: feat(harness): clean up `HarnessV2` spec to always use `harnessOptions` instead of `providerOptions` except for the case where it's actually referring to provider options
+- 8a7fb48: fix(harness): ensure `HarnessAgent` v2 captures performance telemetry durably
+- 41acb58: feat(harness): consistently use `harnessMetadata: HarnessV2Metadata` in spec instead of inaccurate `providerMetadata`
+- Updated dependencies [58718c8]
+  - ai@7.1.19
+
 ## 2.0.12
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @ai-sdk/workflow
 
+## 2.0.141
+
+### Patch Changes
+
+- Updated dependencies [58718c8]
+  - ai@7.1.19
+
 ## 2.0.140
 
 ### Patch Changes

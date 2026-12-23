@@ -1,5 +1,15 @@
 # @ai-sdk/harness-deepagents
 
+## 1.0.225
+
+### Patch Changes
+
+- 58718c8: chore: fix declaration types for TypeScript 7.1 compatibility
+- Updated dependencies [c8bde59]
+- Updated dependencies [8a7fb48]
+- Updated dependencies [41acb58]
+  - @ai-sdk/harness@2.0.13
+
 ## 1.0.224
 
 ### Patch Changes

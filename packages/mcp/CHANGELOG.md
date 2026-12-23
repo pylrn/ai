@@ -1,5 +1,11 @@
 # @ai-sdk/mcp
 
+## 2.0.122
+
+### Patch Changes
+
+- 05831f1: fix(mcp): require `cross-spawn` 7.1.1 or later in the 7.x series to include the Windows command and argument injection fixes.
+
 ## 2.0.121
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @ai-sdk/bytedance
 
+## 2.0.105
+
+### Patch Changes
+
+- 5dbc429: feat(bytedance): report the rendered resolution, ratio and duration, and the number of videos sent, in video `providerMetadata`
+
 ## 2.0.104
 
 ### Patch Changes
